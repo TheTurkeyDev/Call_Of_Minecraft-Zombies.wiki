@@ -9,7 +9,7 @@ Collect points to buy new weapons, unlock doors, etc!
 
 | Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
-| Pistols |
+| **Pistols **|
 | B23R | 3 | 15 | 105 | 10 | No |
 | B34R | 15 | 20 | 180 | 10 | Yes |
 | Executioner | 23 | 5 | 75 | 10 | Yes |
@@ -22,7 +22,7 @@ Collect points to buy new weapons, unlock doors, etc!
 | C-3000 b1at-ch35 | 30 | 6 | 50 | 10 | Yes |
 | Python | 30 | 6 | 84 | 10 | No |
 | Cobra | 50 | 12 | 96 | 10 | Yes |
-| Shotguns |
+| **Shotguns **|
 | M1216 | 30 | 16 | 84 | 15 | No |
 | Mesmerizer | 40 | 24 | 32 | 15 | Yes |
 | Olympia | 20 | 2 | 38 | 15 | No |
@@ -31,7 +31,7 @@ Collect points to buy new weapons, unlock doors, etc!
 | Refitted-870 Mechanical Cranium Sequencer | 30 | 10 | 70 | 15 | Yes |
 | S12 | 24 | 10 | 30 | 15 | No |
 | Synthetic Dozen | 30 | 10 | 50 | 15 | Yes |
-| Assault Riffles |
+| **Assault Riffles** |
 | AN-94 | 5 | 30 | 90 | 7 | No |
 | Actuated Neutralizer 94000 | 10 | 50 | 600 | 7 | Yes |
 | Colt M16A1 | 4 | 30 | 120 | 7 | No |
@@ -48,28 +48,28 @@ Collect points to buy new weapons, unlock doors, etc!
 | SM1L3R | 8 | 30 | 390 | 7 | Yes |
 | Type 25 | 4 | 30 | 150 | 7 | No |
 | Strain 25 | 12 | 30 | 270 | 7 | Yes |
-| Light Machine Guns |
+| **Light Machine Guns** |
 | HAMR | 10 | 135 | 1375 | 5 | No |
 | SLDG-HAMR | 15 | 125 | 625 | 5 | Yes |
 | LSAT | 12 | 100 | 400 | 5 | No |
 | FSIRT | 16 | 100 | 600 | 5 | Yes |
 | RPD | 10 | 100 | 400 | 5 | No |
 | Relativistic Punishment Device | 15 | 125 | 750 | 5 | Yes |
-| Submachine Guns |
+| **Submachine Guns** |
 | Chicom CQB | 2 | 40 | 120 | 5 | No |
 | Chicom Cataclysmic Quadruple Burst | 7 | 40 | 200 | 5 | Yes |
 | MP5 | 3 | 30 | 120 | 5 | No |
 | MP115 Kollider | 7 | 40 | 200 | 5 | Yes |
 | PDW-57 | 2 | 50 | 200 | 5 | No |
 | Predictive Death Wish 57000 | 6 | 50 | 350 | 5 | Yes |
-| Sniper Rifles |
+| **Sniper Rifles** |
 | Barret M82A1 | 50 | 5 | 30 | 20 | Yes |
 | Micro Annihilator | 70 | 7 | 42 | 20 | Yes |
 | DSR 50 | 50 | 4 | 48 | 20 | Yes |
 | Dead Specimen Reactor 5000 | 70 | 8 | 96 | 20 | Yes |
 | SVU-AS | 30 | 12 | 48 | 20 | Yes |
 | Shadowy Veil Utilizer | 50 | 12 | 192 | 20 | Yes |
-| Special |
+| **Special** |
 | Ray Gun | 90 | 20 | 160 | 7 | Yes |
 | Porter's X2 Ray Gun | 120 | 40 | 200 | 20 | Yes |
 
