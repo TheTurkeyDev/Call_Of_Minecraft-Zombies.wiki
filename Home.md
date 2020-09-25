@@ -124,19 +124,20 @@ Quick revive - revive people faster
 * To remove a point, simply break the end portal that appears
 
 ***
+## Zombie Spawns
 
 * To edit the spawns of players, use /zombies edit <arena>
 * To edit the spawns of zombies, use /zombies editspawns <arena>
 
 ***
-
+## Barriers
 * To add a barrier (that zombies can break to get to players), use /zombies addBarrier <arena>
 * Then, using the wooden sword provided, select the block to let them break
 * Then, select the associated spawn point that zombies will be travelling from
 * Then, type in chat a price to repair the barrier (0 if it's free)
 
 ***
-
+## Doors
 * To add a door, use /zombies addDoor <arena>
 * Using the wooden sword provided, select a block on the top left of the door
 * Then, select a block on the bottom right of the door
@@ -145,7 +146,7 @@ Quick revive - revive people faster
 * Select the sign that will open this door and type a price in chat!
 
 ***
-
+## Mystery Boxes
 * To add a mystery box, add a sign on a chest or with a chest under it following sign formatting below
 * To add a weapon purchase location, add a sign as formatted below
 
