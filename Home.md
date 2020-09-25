@@ -7,8 +7,8 @@ Collect points to buy new weapons, unlock doors, etc!
 
 # Weapons
 
-**Pistols**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Pistols
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | B23R | 3 | 15 | 105 | 10 | No |
 | B34R | 15 | 20 | 180 | 10 | Yes |
@@ -23,8 +23,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | Python | 30 | 6 | 84 | 10 | No |
 | Cobra | 50 | 12 | 96 | 10 | Yes |
 
-**Shotguns**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Shotguns
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | M1216 | 30 | 16 | 84 | 15 | No |
 | Mesmerizer | 40 | 24 | 32 | 15 | Yes |
@@ -35,8 +35,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | S12 | 24 | 10 | 30 | 15 | No |
 | Synthetic Dozen | 30 | 10 | 50 | 15 | Yes |
 
-**Assault Riffles**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Assault Riffles
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | AN-94 | 5 | 30 | 90 | 7 | No |
 | Actuated Neutralizer 94000 | 10 | 50 | 600 | 7 | Yes |
@@ -55,8 +55,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | Type 25 | 4 | 30 | 150 | 7 | No |
 | Strain 25 | 12 | 30 | 270 | 7 | Yes |
 
-**Light Machine Guns**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Light Machine Guns**
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | HAMR | 10 | 135 | 1375 | 5 | No |
 | SLDG-HAMR | 15 | 125 | 625 | 5 | Yes |
@@ -65,8 +65,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | RPD | 10 | 100 | 400 | 5 | No |
 | Relativistic Punishment Device | 15 | 125 | 750 | 5 | Yes |
 
-**Submachine Guns**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Submachine Guns
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | Chicom CQB | 2 | 40 | 120 | 5 | No |
 | Chicom Cataclysmic Quadruple Burst | 7 | 40 | 200 | 5 | Yes |
@@ -75,8 +75,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | PDW-57 | 2 | 50 | 200 | 5 | No |
 | Predictive Death Wish 57000 | 6 | 50 | 350 | 5 | Yes |
 
-**Sniper Rifles**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Sniper Rifles
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-dela (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | Barret M82A1 | 50 | 5 | 30 | 20 | Yes |
 | Micro Annihilator | 70 | 7 | 42 | 20 | Yes |
@@ -85,8 +85,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | SVU-AS | 30 | 12 | 48 | 20 | Yes |
 | Shadowy Veil Utilizer | 50 | 12 | 192 | 20 | Yes |
 
-**Special**
-| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
+## Special
+| Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay (ticks) | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | Ray Gun | 90 | 20 | 160 | 7 | Yes |
 | Porter's X2 Ray Gun | 120 | 40 | 200 | 20 | Yes |
@@ -109,13 +109,13 @@ Quick revive - revive people faster
 * Insta-kill - lasts 30 seconds, enough said
 * Fire sale - mystery boxes only cost 10 points
 * Double points - lasts 30 seconds
-* KABOOM - clears all live zombies from the arena
+* Nuke - clears all live zombies from the arena
 
 ***
 
+# Arena Creation and Editing
 
-# Arena Creation
-
+## Arena Initial setup
 * To create an arena, start with /zombies create arena <name>
 * Fly to a point you want to be the upper bound of the arena cuboid and type p1
 * Fly to a point you want to be the lower bound of the arena cuboid and type p2
@@ -153,11 +153,12 @@ Quick revive - revive people faster
 # Signs
 
 To create a sign for use in game, use the format:
-* [zombies]
-* Type
-* Effect/Item
-* Price (if applicable)
-
+`
+[zombies]
+Type
+Effect/Item
+Price (if applicable)
+`
 * Type is one of: box, gun, perk, pack, or teleporter
 * These correspond to the type of item being sold at the sign
 * Pack is the "pack-a-punch" effect
