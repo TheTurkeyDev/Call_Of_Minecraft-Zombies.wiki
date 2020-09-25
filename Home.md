@@ -7,7 +7,7 @@ Collect points to buy new weapons, unlock doors, etc!
 
 # Weapons
 
-**Pistols **
+**Pistols**
 | Weapon | Damage | Clip Ammo | Total Ammo | Fire-delay | Multi-hit |
 | --- | --- | --- | --- | --- | --- |
 | B23R | 3 | 15 | 105 | 10 | No |
