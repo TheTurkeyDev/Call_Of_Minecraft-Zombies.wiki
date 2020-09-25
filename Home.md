@@ -73,6 +73,8 @@ Collect points to buy new weapons, unlock doors, etc!
 | Ray Gun | 90 | 20 | 160 | 7 | Yes |
 | Porter's X2 Ray Gun | 120 | 40 | 200 | 20 | Yes |
 
+***
+
 
 # Perks (Pickup to activate)
 
@@ -91,6 +93,8 @@ Quick revive - revive people faster
 * Double points - lasts 30 seconds
 * KABOOM - clears all live zombies from the arena
 
+***
+
 
 # Arena Creation
 
@@ -101,13 +105,19 @@ Quick revive - revive people faster
 * Then fly to wherever you want there to be zombie spawn points and type add
 * To remove a point, simply break the end portal that appears
 
+***
+
 * To edit the spawns of players, use /zombies edit <arena>
 * To edit the spawns of zombies, use /zombies editspawns <arena>
+
+***
 
 * To add a barrier (that zombies can break to get to players), use /zombies addBarrier <arena>
 * Then, using the wooden sword provided, select the block to let them break
 * Then, select the associated spawn point that zombies will be travelling from
 * Then, type in chat a price to repair the barrier (0 if it's free)
+
+***
 
 * To add a door, use /zombies addDoor <arena>
 * Using the wooden sword provided, select a block on the top left of the door
@@ -116,6 +126,8 @@ Quick revive - revive people faster
 * Select the spawn points in the room the door leads to, so they know to not be used until the door is opened
 * Select the sign that will open this door and type a price in chat!
 
+***
+
 * To add a mystery box, add a sign on a chest or with a chest under it following sign formatting below
 * To add a weapon purchase location, add a sign as formatted below
 
@@ -123,9 +135,9 @@ Quick revive - revive people faster
 
 To create a sign for use in game, use the format:
 * [zombies]
-* <Type>
-* <Effect/Item>
-* <Price> (if applicable)
+* Type
+* Effect/Item
+* Price (if applicable)
 
 * Type is one of: box, gun, perk, pack, or teleporter
 * These correspond to the type of item being sold at the sign
