@@ -157,7 +157,7 @@ To create a sign for use in game, use the format:
 [zombies]
 Type
 Effect/Item
-Price (if applicable)
+Price (if applicable) (/reload, for guns)
 ```
 * Type is one of: box, gun, perk, pack, or teleporter
 * These correspond to the type of item being sold at the sign
