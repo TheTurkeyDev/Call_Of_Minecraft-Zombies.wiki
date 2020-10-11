@@ -94,22 +94,27 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 
 
-# Perks (Pickup to activate)
+# Power-ups (Pickup to activate)
 
-Quick revive - revive people faster
-
-* JuggerNog - shields some of the damage done to you
-* Speed Cola - reloads your weapon faster
-* Stamin-up - allows you to run faster
-* Electric Cherry - hurts nearby zombies on reload
 * Double Tap - lets you fire your weapon faster
-* Mule Kick - lets you have 3 weapons
-* PHD Flopper - shields from fall damage and creates an explosion
 * Max Ammo - enough said
 * Insta-kill - lasts 30 seconds, enough said
 * Fire sale - mystery boxes only cost 10 points
 * Double points - lasts 30 seconds
 * Nuke - clears all live zombies from the arena
+
+***
+
+# Perks (via Perk Machines)
+* JuggerNog - shields some of the damage done to you
+* Speed Cola - reloads your weapon faster
+* Quick revive - revive people faster
+* Double-tap (Not available)
+* Stamin-up - allows you to run faster
+* PHD Flopper - shields from fall damage and creates an explosion
+* Deadshot_Daquir (Not available)
+* Mule Kick - lets you have 3 weapons
+* Electric Cherry - hurts nearby zombies on reload
 
 ***
 
