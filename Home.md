@@ -7,7 +7,7 @@ Collect points to buy new weapons, unlock doors, etc!
 
 # Weapons
 
-* [View the weapons and their stats](#Weapons)
+* [View the weapons and their stats](Weapons)
 
 ***
 
