@@ -73,7 +73,7 @@ Collect points to buy new weapons, unlock doors, etc!
 * To add a mystery box, add a sign on a chest or with a chest under it following sign formatting below
 * To add a weapon purchase location, add a sign as formatted below
 
-# Signs
+# [Signs](Signs)
 
 To create a sign for use in game, use the format:
 ```
