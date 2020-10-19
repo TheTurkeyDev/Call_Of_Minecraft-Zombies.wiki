@@ -39,7 +39,7 @@ Collect points to buy new weapons, unlock doors, etc!
 # Arena Creation and Editing
 
 ## Arena Initial setup
-* To create an arena, start with /zombies create arena (name)
+* To create an arena, start with `/zombies create arena (name)`
 * Fly to a point you want to be the upper bound of the arena cuboid and type p1
 * Fly to a point you want to be the lower bound of the arena cuboid and type p2
 * Fly to wherever you want the various spawn to be, and set them.
@@ -49,19 +49,19 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 ## Zombie Spawns
 
-* To edit the spawns of players, use /zombies edit (arena)
-* To edit the spawns of zombies, use /zombies editspawns (arena)
+* To edit the spawns of players, use `/zombies edit (arena)`
+* To edit the spawns of zombies, use `/zombies editspawns (arena)`
 
 ***
 ## Barriers
-* To add a barrier (that zombies can break to get to players), use /zombies addbarrier (arena)
+* To add a barrier (that zombies can break to get to players), use `/zombies addbarrier (arena)`
 * Then, using the wooden sword provided, select the block to let them break
 * Then, select the associated spawn point that zombies will be travelling from
 * Then, type in chat a price to repair the barrier (0 if it's free)
 
 ***
 ## Doors
-* To add a door, use /zombies addDoor <arena>
+* To add a door, use `/zombies addDoor (arena)`
 * Using the wooden sword provided, select a block on the top left of the door
 * Then, select a block on the bottom right of the door
 * All blocks in this rectangle will convert to air when the door is opened
