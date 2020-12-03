@@ -4,3 +4,10 @@
 Join
 (Arena)
 ```
+
+## Teleport
+```
+[Zombies]
+Teleporter
+(name)
+```
