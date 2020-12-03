@@ -5,7 +5,7 @@ Join
 (Arena)
 ```
 
-## Teleport
+## Teleporter
 ```
 [Zombies]
 Teleporter
