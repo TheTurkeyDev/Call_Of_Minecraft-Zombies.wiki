@@ -3,8 +3,8 @@
 This plugin's Identifier: `com/theprogrammingturkey/comz`
 
 ## Leaderboard
-* `leaderboard_(stat)_(pos)` // Gets the `pos` ranked player for that leaderboard stat 
-* `leaderboard_(stat)_(playerName)` // Gets the `playerName` stat line for the specified leaderboard
+* `leaderboard_(stat)_(pos)` // Gets the `pos` ranked player for that leaderboard `stat`
+* `leaderboard_(stat)_(playerName)` // Gets the `playerName` `stat` line for the specified leaderboard
   * available stats:
     * kills
     * revives
