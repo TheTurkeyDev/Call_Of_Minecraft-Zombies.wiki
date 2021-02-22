@@ -14,7 +14,7 @@ This plugin's Identifier: `com/theprogrammingturkey/comz`
     * highestRound
     * mostPoints
 ## Game
-* `arena_(arenaName)_(info) // Get's and displays the specified `info` for the supplied `arenaName`
+* `arena_(arenaName)_(info)` // Get's and displays the specified `info` for the supplied `arenaName`
   * supported info
     * status
     * wave
