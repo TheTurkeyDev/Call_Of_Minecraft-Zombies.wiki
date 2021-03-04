@@ -1,3 +1,6 @@
+Below are all the current permissions in the plugin.
+The hierarchy shows permissions which override other permissions. i.e if a player has the `zombies.user` permission, they are defacto given permission to all sub permissions and thus don't explicitly need to be given the `zombies.listarenas` permission.
+
 ```
 .
 └── zombies.admin                                // Admin permission gives all permissions
