@@ -1,3 +1,4 @@
+```
 .
 └── zombies.admin                                // Admin permission gives all permissions
     ├── zombies.user                             // User permission gives all user level permissions
@@ -30,3 +31,4 @@
     ├── zombies.disablepower                     // Allows the player to disable the power for an arena
     ├── zombies.cancel                           // Allows the player to cancel admin arena edit actions in progress
     └── zombies.debug                            // Allows the player to see debug information while in game
+```
