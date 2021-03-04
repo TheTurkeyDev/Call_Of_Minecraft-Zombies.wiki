@@ -5,9 +5,9 @@ Welcome to the Call Of Minecraft - Zombies wiki!
 Right click to fire a weapon, left click to reload!
 Collect points to buy new weapons, unlock doors, etc!
 
-# Weapons
+# [Permissions](Permissions)
 
-* [View the weapons and their stats](Weapons)
+# [Weapons](Weapons)
 
 ***
 
