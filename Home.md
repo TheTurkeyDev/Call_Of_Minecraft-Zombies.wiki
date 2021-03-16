@@ -80,3 +80,4 @@ Collect points to buy new weapons, unlock doors, etc!
 * Create Teleporter signs that when players use will teleport them to the location above. See [Signs](Signs) for more info on the sign
 
 # [Signs](Signs)
+# [Kits](Kits)
