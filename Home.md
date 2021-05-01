@@ -54,7 +54,7 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 ## Barriers
 * To add a barrier (that zombies can break to get to players), use `/zombies addbarrier (arena)`
-* Then, using the wooden sword provided, select the block to let them break
+* Then, using the wooden sword provided, select each block you wish to let the zombies break as a barrier
 * Then, select the associated spawn point that zombies will be travelling from
 * Then, type in chat a price to repair the barrier (0 if it's free)
 
