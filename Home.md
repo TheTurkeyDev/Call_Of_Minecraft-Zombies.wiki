@@ -46,9 +46,9 @@ Collect points to buy new weapons, unlock doors, etc!
 * To remove a point, simply break the end portal that appears
 
 ***
-## Zombie Spawns
+## Zombie Spawns / Player Spawns
 
-* To edit the spawns of players, use `/zombies edit (arena)`
+* To edit the spawns of players, use `/zombies edit (arena)`#following this command you can type sw, lw, gw 
 * To edit the spawns of zombies, use `/zombies editspawns (arena)`
 
 ***
