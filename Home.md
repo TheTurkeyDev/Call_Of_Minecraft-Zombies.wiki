@@ -48,7 +48,7 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 ## Zombie Spawns / Player Spawns
 
-* To edit the spawns of players, use `/zombies edit (arena)`#following this command you can type sw, lw, gw 
+* To edit the spawns of players, use `/zombies edit (arena)`#following this command you can type `sw` `lw` `gw` 
 * To edit the spawns of zombies, use `/zombies editspawns (arena)`
 
 ***
