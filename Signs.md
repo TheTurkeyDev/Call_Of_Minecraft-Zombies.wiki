@@ -64,7 +64,7 @@ Teleporter
 Power
 ```
 
-## Kit
+## Ammo Crate
 ```
 [Zombies]
 Ammo Crate
