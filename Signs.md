@@ -63,3 +63,10 @@ Teleporter
 [Zombies]
 Power
 ```
+
+## Kit
+```
+[Zombies]
+Ammo Crate
+(price)
+```
