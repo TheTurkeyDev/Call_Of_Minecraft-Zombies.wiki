@@ -14,7 +14,6 @@ Collect points to buy new weapons, unlock doors, etc!
 
 # Power-ups (Pickup to activate)
 
-* Double Tap - lets you fire your weapon faster
 * Max Ammo - enough said
 * Insta-kill - lasts 30 seconds, enough said
 * Fire sale - mystery boxes only cost 10 points
@@ -24,7 +23,7 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 
 # Perks (via Perk Machines)
-* JuggerNog - shields some of the damage done to you
+* Juggernog - shields some of the damage done to you
 * Speed Cola - reloads your weapon faster
 * Quick revive - revive people faster
 * Double-tap (Not available)
