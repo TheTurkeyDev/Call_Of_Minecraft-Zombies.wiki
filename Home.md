@@ -26,12 +26,12 @@ Collect points to buy new weapons, unlock doors, etc!
 * Juggernog - shields some of the damage done to you
 * Speed Cola - reloads your weapon faster
 * Quick revive - revive people faster
-* Double-tap (Not available)
 * Stamin-up - allows you to run faster
 * PHD Flopper - Negates fall damage and creates an explosion that damages nearby zombies!
-* Deadshot_Daquir (Not available)
 * Mule Kick - lets you have 3 weapons
 * Electric Cherry - hurts nearby zombies on reload
+* Double-tap (Not available)
+* Deadshot_Daquir (Not available)
 
 ***
 
