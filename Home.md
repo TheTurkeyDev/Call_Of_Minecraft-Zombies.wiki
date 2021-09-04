@@ -28,7 +28,7 @@ Collect points to buy new weapons, unlock doors, etc!
 * Quick revive - revive people faster
 * Double-tap (Not available)
 * Stamin-up - allows you to run faster
-* PHD Flopper - shields from fall damage and creates an explosion
+* PHD Flopper - Negates fall damage and creates an explosion that damages nearby zombies!
 * Deadshot_Daquir (Not available)
 * Mule Kick - lets you have 3 weapons
 * Electric Cherry - hurts nearby zombies on reload
