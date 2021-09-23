@@ -36,12 +36,14 @@ Collect points to buy new weapons, unlock doors, etc!
 ***
 ## (Perk Machine Keys)
 * - juggernog
-* - quick_revive
 * - speed_cola
-* - mule_kick
+* - quick_revive
 * - stamin_up
-* - electric_c
 * - phd_flopper
+* - mule_kick
+* - electric_c
+* - Double_tap (Not available)
+* - Deadshot (Not available)
 ***
 
 # Arena Creation and Editing
