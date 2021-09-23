@@ -36,6 +36,18 @@ Perk Machine
 (price)
 ```
 
+***
+## (Perk Machine Keys)
+* - juggernog
+* - speed_cola
+* - quick_revive
+* - stamin_up
+* - phd_flopper
+* - mule_kick
+* - electric_c
+* - Double_tap (Not available)
+* - Deadshot (Not available)
+
 ## Pack a Punch
 ```
 [Zombies]
