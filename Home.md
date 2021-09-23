@@ -34,8 +34,6 @@ Collect points to buy new weapons, unlock doors, etc!
 * Deadshot_Daquir (Not available)
 
 ***
-
-***
 ## (Perk Machine Keys)
 * - juggernog
 * - quick_revive
