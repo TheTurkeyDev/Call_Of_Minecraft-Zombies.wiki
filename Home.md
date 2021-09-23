@@ -83,13 +83,13 @@ Collect points to buy new weapons, unlock doors, etc!
 
 ***
 ## (Perk Machine Keys)
-# - juggernog
-# - quick_revive
-# - speed_cola
-# - mule_kick
-# - stamin_up
-# - electric_c
-# - phd_flopper
+* - juggernog
+* - quick_revive
+* - speed_cola
+* - mule_kick
+* - stamin_up
+* - electric_c
+* - phd_flopper
 ***
 
 
