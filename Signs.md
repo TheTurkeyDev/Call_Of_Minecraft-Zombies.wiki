@@ -32,11 +32,9 @@ Mystery Box
 ```
 [Zombies]
 Perk Machine
-(perk)
+(key/perk)
 (price)
 ```
-
-***
 ## (Perk Machine Keys)
 * - juggernog
 * - speed_cola
