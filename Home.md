@@ -14,11 +14,12 @@ Collect points to buy new weapons, unlock doors, etc!
 
 # Power-ups (Pickup to activate)
 
-* Max Ammo - enough said
-* Insta-kill - lasts 30 seconds, enough said
-* Fire sale - mystery boxes only cost 10 points
-* Double points - lasts 30 seconds
-* Nuke - clears all live zombies from the arena
+* Max Ammo(Chest) - enough said
+* Insta-kill(Diamond Sword) - lasts 30 seconds, enough said
+* Fire sale(Gold ingot) - mystery boxes only cost 10 points
+* Double points(Exp Bottle) - lasts 30 seconds
+* Nuke(TNT) - clears all live zombies from the arena
+* Carpenter(Diamond Pickaxe) - Repairs all barriers
 
 ***
 
