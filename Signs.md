@@ -80,3 +80,14 @@ Power
 Ammo Crate
 (price)
 ```
+
+## Door
+```
+[Zombies]
+Door
+```
+
+## Repair Barrier
+```
+[BarrierRepair]
+```
