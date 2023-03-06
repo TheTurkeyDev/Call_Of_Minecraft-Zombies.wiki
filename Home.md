@@ -68,6 +68,7 @@ Collect points to buy new weapons, unlock doors, etc!
 * Fly to wherever you want the various spawn to be, and set them.
 * Then fly to wherever you want there to be zombie spawn points and type add
 * To remove a point, simply break the end portal that appears
+* To disable an arena, incase you want to add on to the build, type `/zombies disable (arena_name)`
 
 ***
 ## Zombie Spawns / Player Spawns
