@@ -6,7 +6,7 @@
 * `comz_leaderboard_(stat)_(playerName)` Gets the `playerName` `stat` line for the specified leaderboard
   * `comz_leaderboard_(stat)_(playerName)_value` Same as above but only returns the value and not the player name
 
-**available stats:**
+available (stat) options:
   * kills
   * revives
   * deaths
