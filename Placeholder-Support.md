@@ -18,7 +18,7 @@ available (stat) options:
 ## Game
 * `comz_arena_(arenaName)_(info)` Get's and displays the specified `info` for the supplied `arenaName`
 
-available (info) options
+available (info) options:
   * status
   * wave
   * players
